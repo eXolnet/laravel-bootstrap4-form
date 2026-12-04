@@ -27,6 +27,10 @@ And the facade to the ``facades`` array in `config/app.php`:
 'LaravelBootstrap4Form' => Exolnet\LaravelBootstrap4Form\LaravelBootstrap4FormFacade::class
 ```
 
+### PHP 8.6
+
+On PHP 8.6, we recommend Laravel 13.30 or later. Earlier versions (including all Laravel 12 releases) call `spl_object_hash()` in `Illuminate\Container\Container`, which PHP 8.6 deprecates, so you will see a deprecation notice. It is harmless, and this package is not the cause. These combinations are excluded from our CI matrix.
+
 ## Usage
 
 Explain how to use your package.
